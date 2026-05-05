@@ -27,3 +27,10 @@ Landing page responsive para un servicio de soporte técnico.
 ## Autor
 
 Proyecto Final Frontend by Blackmagenuit - 2026
+
+## Publicacion
+
+- Sitio en GitHub Pages: https://blackmagenuit.github.io/proyecto_final_frontend_IDT/
+- Repositorio: https://github.com/blackmagenuit/proyecto_final_frontend_IDT
+- Version estable: v1.0.0
+- Release v1.0.0: https://github.com/blackmagenuit/proyecto_final_frontend_IDT/releases/tag/v1.0.0
