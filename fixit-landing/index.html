@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FixIT Express</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar">
+      <h1 class="logo">FixIT Express</h1>
+
+      <button class="menu-btn" id="menuBtn">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <h2>Soporte técnico rápido, confiable y sin complicaciones</h2>
+        <p>Solucionamos problemas de computadoras, redes, software y mantenimiento para hogares y pequeños negocios.</p>
+        <a href="#contacto" class="btn">Solicitar servicio</a>
+      </div>
+
+      <div class="hero-card">
+        <h3>Diagnóstico inicial</h3>
+        <p>Revisión rápida de tu problema y propuesta de solución.</p>
+        <span>Desde Gs. 50.000</span>
+      </div>
+    </section>
+
+    <section class="section" id="servicios">
+      <h2>Nuestros servicios</h2>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Reparación de PC</h3>
+          <p>Formateo, limpieza, instalación de programas y optimización.</p>
+        </article>
+
+        <article class="card">
+          <h3>Redes y WiFi</h3>
+          <p>Configuración de routers, mejora de señal y seguridad.</p>
+        </article>
+
+        <article class="card">
+          <h3>Soporte remoto</h3>
+          <p>Ayuda rápida desde cualquier lugar mediante conexión remota.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section benefits" id="beneficios">
+      <h2>¿Por qué elegirnos?</h2>
+
+      <ul>
+        <li>Atención rápida</li>
+        <li>Precios claros</li>
+        <li>Servicio para hogares y negocios</li>
+        <li>Asesoría personalizada</li>
+      </ul>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <h2>Contacto</h2>
+
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Tu nombre" required />
+        <input type="email" id="email" placeholder="Tu email" required />
+        <textarea id="message" placeholder="Contanos tu problema" required></textarea>
+        <button type="submit">Enviar consulta</button>
+      </form>
+
+      <p id="formMessage"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 FixIT Express - Proyecto Final Frontend by Blackmagenuit</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
